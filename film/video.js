@@ -46,6 +46,7 @@ export function parseVideoUrl(value) {
         ? segments[idIndex + 1]
         : "");
     const embed = new URL(`https://player.vimeo.com/video/${id}`);
+    embed.searchParams.set("app_id", "122963");
     if (privateHash) embed.searchParams.set("h", privateHash);
     embed.searchParams.set("autoplay", "1");
     embed.searchParams.set("title", "0");
