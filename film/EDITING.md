@@ -10,7 +10,7 @@ In `content.json`, edit an existing project or copy one object in the `projects`
 - `category`: the filter label, such as `Short film`, `Sponsored film`, or `Campaign`.
 - `descriptor`: the small format label on the poster.
 - `description`: optional one sentence.
-- `poster`: a path such as `assets/my-film.jpg`. Add the image to `film/assets/` first. Leave it empty for the typographic artwork used by APERTURE.
+- `poster`: a local path such as `assets/my-film.jpg` (add the image to `film/assets/` first) or an HTTPS image URL. For a YouTube thumbnail, use `https://i.ytimg.com/vi/VIDEO_ID/maxresdefault.jpg`.
 - `videoUrl`: a YouTube or Vimeo watch/share URL. The site creates the player embed automatically.
 - `projectUrl`: the main project page to open when a project has no video or when visitors choose its title link.
 - `sourceUrl`: an optional catalogue page link shown beside the player action.
