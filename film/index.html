@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#101110" />
+    <meta
+      name="description"
+      content="Selected film work by Yosun Chang: narrative shorts, sponsored films, and campaign work."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Film — Yosun Chang" />
+    <meta
+      property="og:description"
+      content="Selected film work by Yosun Chang."
+    />
+    <meta
+      property="og:image"
+      content="https://demo.yosun.vc/film/assets/bcep-theatre.webp"
+    />
+    <title>Film — Yosun Chang</title>
+    <link rel="preconnect" href="https://www.youtube-nocookie.com" />
+    <link rel="preconnect" href="https://player.vimeo.com" />
+    <link rel="stylesheet" href="./style.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "CollectionPage",
+        "name": "Film — Yosun Chang",
+        "url": "https://demo.yosun.vc/film/",
+        "creator": {
+          "@type": "Person",
+          "name": "Yosun Chang"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <a class="wordmark" href="#top" aria-label="Yosun Chang film portfolio home">
+        <span class="wordmark__mark" aria-hidden="true">YC</span>
+        <span class="wordmark__text">Yosun Chang<span>Film portfolio</span></span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="#work">Selected work</a>
+        <a href="https://clay.film/films" target="_blank" rel="noreferrer">Filmography</a>
+        <a class="nav-cta" href="https://xprize.aperture.buzz" target="_blank" rel="noreferrer">APERTURE / XPRIZE</a>
+      </nav>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open navigation">
+        <span></span><span></span>
+      </button>
+      <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+        <a href="#work">Selected work</a>
+        <a href="https://clay.film/films" target="_blank" rel="noreferrer">Filmography</a>
+        <a href="https://xprize.aperture.buzz" target="_blank" rel="noreferrer">APERTURE / XPRIZE</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="top" aria-labelledby="hero-title">
+        <div class="hero__copy">
+          <p class="eyebrow"><span class="eyebrow__dot"></span><span id="hero-kicker">A portfolio in motion</span></p>
+          <h1 id="hero-title">Stories in<br /><em>motion.</em></h1>
+          <p class="hero__description" id="hero-description">
+            Film work by Yosun Chang, from narrative shorts to campaign films.
+          </p>
+          <div class="hero__actions">
+          <a class="button button--light" href="#work">Explore selected work</a>
+            <button class="text-button" id="hero-play" type="button" data-video-url="" hidden>
+              <span class="play-icon" aria-hidden="true">▶</span> Play the reel
+            </button>
+          </div>
+          <p class="hero__reel-note" id="hero-reel-note">Director’s reel arriving soon.</p>
+          <div class="hero__index" aria-hidden="true"><span>FILM</span><span>YOSUN CHANG</span></div>
+        </div>
+
+        <div class="hero__visual" aria-label="Film stills">
+          <div class="hero__image-wrap">
+            <img
+              id="hero-poster"
+              src="./assets/bcep-theatre.webp"
+              alt="A theatrical still from Boys Club Exclusion Principle"
+              fetchpriority="high"
+            />
+          </div>
+          <div class="hero__image-shade"></div>
+          <div class="hero__frame-note"><span>SELECTED FILMOGRAPHY</span></div>
+          <div class="hero__reel-indicator"><span class="reel-indicator__line"></span><span id="hero-reel-label">REEL / SOON</span></div>
+          <div class="hero__corner hero__corner--top"></div>
+          <div class="hero__corner hero__corner--bottom"></div>
+        </div>
+        <div class="hero__scroll" aria-hidden="true"><span></span>Scroll to explore</div>
+      </section>
+
+      <section class="work-section" id="work" aria-labelledby="work-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow"><span class="eyebrow__dot"></span>THE WORK</p>
+            <h2 id="work-title">Selected <em>frames.</em></h2>
+          </div>
+          <p class="section-heading__note">A collection of films and moving-image projects.<br />Choose a film to watch or follow its project page.</p>
+        </div>
+
+        <div class="work-toolbar">
+          <div class="filter-list" id="filters" role="group" aria-label="Filter projects"></div>
+          <p class="work-count" id="work-count" aria-live="polite"></p>
+        </div>
+
+        <div class="film-grid" id="film-grid" aria-live="polite">
+          <p class="loading-note">Loading selected work…</p>
+        </div>
+
+        <div class="filmography-link">
+          <p>More films and full catalogue</p>
+          <a href="https://clay.film/films" target="_blank" rel="noreferrer">Visit the Clay filmography</a>
+        </div>
+      </section>
+
+      <section class="closing-note" aria-label="Portfolio note">
+        <span class="closing-note__index">YC / FILM</span>
+        <p>Every frame opens<br />another <em>world.</em></p>
+          <a href="https://yosun.vc" target="_blank" rel="noreferrer">yosun.vc</a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>Yosun Chang</span>
+      <span>Film portfolio</span>
+          <a href="https://clay.film/films" target="_blank" rel="noreferrer">Filmography on Clay</a>
+      <span>© <span id="year"></span></span>
+    </footer>
+
+    <dialog class="player-dialog" id="player-dialog" aria-labelledby="dialog-heading">
+      <div class="player-dialog__shell">
+        <div class="player-dialog__header">
+          <div>
+            <p class="eyebrow"><span class="eyebrow__dot"></span>NOW PLAYING</p>
+            <h2 id="dialog-heading">Film title</h2>
+          </div>
+          <button class="dialog-close" id="dialog-close" type="button" aria-label="Close video">
+            <span aria-hidden="true">×</span>
+          </button>
+        </div>
+        <div class="player-frame">
+          <iframe
+            id="video-frame"
+            src=""
+            title="Film video player"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowfullscreen
+          ></iframe>
+        </div>
+        <div class="player-dialog__footer">
+          <span id="video-platform">VIDEO</span>
+          <a id="video-source" href="#" target="_blank" rel="noreferrer">Open on platform</a>
+          <a id="project-source" href="#" target="_blank" rel="noreferrer" hidden>Project details</a>
+        </div>
+      </div>
+    </dialog>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,78 @@
+{
+  "hero": {
+    "kicker": "A portfolio in motion",
+    "headline": ["Stories in", "motion."],
+    "description": "Film work by Yosun Chang, from narrative shorts to campaign films.",
+    "poster": "assets/bcep-theatre.webp",
+    "posterAlt": "A theatrical still from Boys Club Exclusion Principle",
+    "reelUrl": "",
+    "reelLabel": "Director’s reel"
+  },
+  "projects": [
+    {
+      "id": "aperture-xprize-trailer",
+      "title": "APERTURE",
+      "category": "Campaign",
+      "descriptor": "XPRIZE trailer",
+      "description": "APERTURE trailer for XPRIZE.",
+      "poster": "",
+      "posterAlt": "",
+      "videoUrl": "",
+      "projectUrl": "https://xprize.aperture.buzz",
+      "projectLabel": "Explore the XPRIZE project",
+      "sourceUrl": ""
+    },
+    {
+      "id": "boys-club-exclusion-principle",
+      "title": "Boys Club Exclusion Principle",
+      "category": "Short film",
+      "descriptor": "Narrative short",
+      "description": "A girl learns the rules of belonging in a Taiwanese preschool.",
+      "poster": "assets/bcep-theatre.webp",
+      "posterAlt": "A theatrical still from Boys Club Exclusion Principle",
+      "videoUrl": "https://vimeo.com/1252881397",
+      "projectUrl": "https://a.clay.film/boys-club-exclusion-principle",
+      "projectLabel": "View on Clay",
+      "sourceUrl": "https://a.clay.film/boys-club-exclusion-principle"
+    },
+    {
+      "id": "to-the-man-who-never-shows-up",
+      "title": "To the Man Who Never Shows Up",
+      "category": "Short film",
+      "descriptor": "Short film",
+      "description": "",
+      "poster": "assets/to-the-man.webp",
+      "posterAlt": "A still from To the Man Who Never Shows Up",
+      "videoUrl": "https://www.youtube.com/watch?v=h4IkaTtkrno",
+      "projectUrl": "https://a.clay.film/to-the-man-who-never-shows-up",
+      "projectLabel": "View on Clay",
+      "sourceUrl": "https://a.clay.film/to-the-man-who-never-shows-up"
+    },
+    {
+      "id": "priceless",
+      "title": "Priceless",
+      "category": "Sponsored film",
+      "descriptor": "Sponsored short",
+      "description": "A holiday sweater spot featuring a personalized sweater design.",
+      "poster": "assets/priceless-wide.jpg",
+      "posterAlt": "The Priceless film title card over a personalized holiday sweater",
+      "videoUrl": "https://www.youtube.com/watch?v=VgWHuqSNJHQ",
+      "projectUrl": "https://a.clay.film/priceless",
+      "projectLabel": "View on Clay",
+      "sourceUrl": "https://a.clay.film/priceless"
+    },
+    {
+      "id": "shinrin-yoku-yodeling-1",
+      "title": "Shinrin-Yoku Yodeling 1",
+      "category": "Short film",
+      "descriptor": "Short film",
+      "description": "",
+      "poster": "assets/shinrin-yoku-yodeling-1-wide.jpg",
+      "posterAlt": "A still from Shinrin-Yoku Yodeling 1",
+      "videoUrl": "https://www.youtube.com/watch?v=BMWWd58pQ0c",
+      "projectUrl": "https://a.clay.film/shinrin-yoku-yodeling-1",
+      "projectLabel": "View on Clay",
+      "sourceUrl": "https://a.clay.film/shinrin-yoku-yodeling-1"
+    }
+  ]
+}
